@@ -25,7 +25,7 @@ public class CustomersControllerTests
         var controller = new CustomersController(dbContext);
         var input = new Customer
         {
-            Id = 1,
+            Id = 2,
             Name = "Ada",
             Address = "London",
             PhoneNo = "1234567890",
