@@ -147,7 +147,7 @@ namespace DemoAngularCrudApi.Controllers
             }
             catch(Exception ex)
             {
-                return NotFound();
+                return NotFound(ex.Message);
             }
 
             return NoContent();
