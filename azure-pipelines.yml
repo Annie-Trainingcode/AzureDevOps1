@@ -1,8 +1,3 @@
-# Starter pipeline
-# Start with a minimal pipeline that you can customize to build and deploy your code.
-# Add steps that build, run tests, deploy, and more:
-# https://aka.ms/yaml
-
 trigger:
 - master
 
@@ -10,20 +5,41 @@ pool:
   vmImage: ubuntu-latest
 
 steps:
+
+# Restore
 - task: DotNetCoreCLI@2
+  displayName: Restore
+
   inputs:
-    command: 'restore'
+    command: restore
     projects: '**/*.csproj'
 
+# Build
 - task: DotNetCoreCLI@2
+  displayName: Build
+
   inputs:
-    command: 'build'
+    command: build
     projects: '**/*.csproj'
     arguments: '--configuration Release'
 
+# Test
 - task: DotNetCoreCLI@2
+  displayName: Test
+
   inputs:
-    command: 'test'
+    command: test
     projects: '**/*Tests.csproj'
     arguments: '--configuration Release'
 
+- task: Docker@2
+  displayName: Build and Push
+
+  inputs:
+    command: buildAndPush
+    repository: customerapi
+    dockerfile: '**/Dockerfile'
+    containerRegistry: 'acrdocker-connection'
+    tags: |
+      latest
+      $(Build.BuildId)
