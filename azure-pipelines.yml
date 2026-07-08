@@ -32,14 +32,3 @@ steps:
     projects: '**/*Tests.csproj'
     arguments: '--configuration Release'
 
-- task: Docker@2
-  displayName: Build and Push
-
-  inputs:
-    command: buildAndPush
-    repository: customerapi
-    dockerfile: '**/Dockerfile'
-    containerRegistry: 'acrdocker-connection'
-    tags: |
-      latest
-      $(Build.BuildId)
