@@ -1,0 +1,65 @@
+trigger:
+- master
+
+pool:
+  vmImage: 'windows-latest'
+
+variables:
+  buildConfiguration: 'Release'
+
+stages:
+
+#  BUILD STAGE
+- stage: Build
+  displayName: "Build and Publish"
+  jobs:
+  - job: BuildJob
+    steps:
+
+    - task: DotNetCoreCLI@2
+      displayName: "Restore"
+      inputs:
+        command: 'restore'
+        projects: '**/*.csproj'
+
+    - task: DotNetCoreCLI@2
+      displayName: "Build"
+      inputs:
+        command: 'build'
+        projects: '**/*.csproj'
+        arguments: '--configuration $(buildConfiguration)'
+
+    - task: DotNetCoreCLI@2
+      displayName: "Publish"
+      inputs:
+        command: 'publish'
+        publishWebProjects: true
+        arguments: '--configuration $(buildConfiguration) --output $(Build.ArtifactStagingDirectory)'
+        zipAfterPublish: true
+
+    - publish: $(Build.ArtifactStagingDirectory)
+      artifact: drop
+
+
+#  DEPLOY TO AZURE APP SERVICE
+- stage: Deploy_Prod
+  displayName: "Deploy to Azure App Service"
+  dependsOn: Build
+  jobs:
+  - deployment: DeployToAzure
+    environment: 'prod'   #  your environment (approval triggers here)
+    strategy:
+      runOnce:
+        deploy:
+          steps:
+
+          - download: current
+            artifact: drop
+
+          - task: AzureWebApp@1
+            displayName: "Deploy to App Service"
+            inputs:
+              azureSubscription: 'logic-house-connection'
+              appName: 'aecslogichouseapp'
+              appType: 'webApp'
+              package: '$(Pipeline.Workspace)/drop/**/*.zip'
