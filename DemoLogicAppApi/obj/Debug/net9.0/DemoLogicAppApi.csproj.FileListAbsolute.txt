@@ -260,45 +260,9 @@ C:\Users\Administrator\Desktop\Integration services\DemoLogicAppApi\bin\Debug\ne
 C:\Users\Administrator\Desktop\Integration services\DemoLogicAppApi\bin\Debug\net9.0\publish\publish\publish\publish\publish\DemoLogicAppApi.deps.json
 C:\Users\Administrator\Desktop\Integration services\DemoLogicAppApi\bin\Debug\net9.0\publish\publish\publish\publish\publish\DemoLogicAppApi.runtimeconfig.json
 C:\Users\Administrator\Desktop\Integration services\DemoLogicAppApi\bin\Debug\net9.0\publish\publish\publish\publish\publish\DemoLogicAppApi.staticwebassets.endpoints.json
-C:\Users\Administrator\Desktop\AzureDevOps\Practice\DemoLogicAppApi\bin\Debug\net9.0\publish\publish\publish\publish\publish\web.config
-C:\Users\Administrator\Desktop\AzureDevOps\Practice\DemoLogicAppApi\bin\Debug\net9.0\publish\publish\publish\publish\web.config
 C:\Users\Administrator\Desktop\AzureDevOps\Practice\DemoLogicAppApi\bin\Debug\net9.0\appsettings.Development.json
 C:\Users\Administrator\Desktop\AzureDevOps\Practice\DemoLogicAppApi\bin\Debug\net9.0\appsettings.json
-C:\Users\Administrator\Desktop\AzureDevOps\Practice\DemoLogicAppApi\bin\Debug\net9.0\publish\appsettings.Development.json
-C:\Users\Administrator\Desktop\AzureDevOps\Practice\DemoLogicAppApi\bin\Debug\net9.0\publish\appsettings.json
-C:\Users\Administrator\Desktop\AzureDevOps\Practice\DemoLogicAppApi\bin\Debug\net9.0\publish\DemoLogicAppApi.deps.json
-C:\Users\Administrator\Desktop\AzureDevOps\Practice\DemoLogicAppApi\bin\Debug\net9.0\publish\DemoLogicAppApi.runtimeconfig.json
-C:\Users\Administrator\Desktop\AzureDevOps\Practice\DemoLogicAppApi\bin\Debug\net9.0\publish\DemoLogicAppApi.staticwebassets.endpoints.json
-C:\Users\Administrator\Desktop\AzureDevOps\Practice\DemoLogicAppApi\bin\Debug\net9.0\publish\publish\DemoLogicAppApi.staticwebassets.endpoints.json
-C:\Users\Administrator\Desktop\AzureDevOps\Practice\DemoLogicAppApi\bin\Debug\net9.0\publish\publish\publish\appsettings.Development.json
-C:\Users\Administrator\Desktop\AzureDevOps\Practice\DemoLogicAppApi\bin\Debug\net9.0\publish\publish\publish\appsettings.json
-C:\Users\Administrator\Desktop\AzureDevOps\Practice\DemoLogicAppApi\bin\Debug\net9.0\publish\publish\publish\DemoLogicAppApi.deps.json
-C:\Users\Administrator\Desktop\AzureDevOps\Practice\DemoLogicAppApi\bin\Debug\net9.0\publish\publish\publish\DemoLogicAppApi.runtimeconfig.json
-C:\Users\Administrator\Desktop\AzureDevOps\Practice\DemoLogicAppApi\bin\Debug\net9.0\publish\publish\publish\DemoLogicAppApi.staticwebassets.endpoints.json
-C:\Users\Administrator\Desktop\AzureDevOps\Practice\DemoLogicAppApi\bin\Debug\net9.0\publish\publish\publish\publish\appsettings.Development.json
-C:\Users\Administrator\Desktop\AzureDevOps\Practice\DemoLogicAppApi\bin\Debug\net9.0\publish\publish\publish\publish\appsettings.json
-C:\Users\Administrator\Desktop\AzureDevOps\Practice\DemoLogicAppApi\bin\Debug\net9.0\publish\publish\publish\publish\DemoLogicAppApi.deps.json
-C:\Users\Administrator\Desktop\AzureDevOps\Practice\DemoLogicAppApi\bin\Debug\net9.0\publish\publish\publish\publish\DemoLogicAppApi.runtimeconfig.json
-C:\Users\Administrator\Desktop\AzureDevOps\Practice\DemoLogicAppApi\bin\Debug\net9.0\publish\publish\publish\publish\DemoLogicAppApi.staticwebassets.endpoints.json
-C:\Users\Administrator\Desktop\AzureDevOps\Practice\DemoLogicAppApi\bin\Debug\net9.0\publish\publish\publish\publish\publish\appsettings.Development.json
-C:\Users\Administrator\Desktop\AzureDevOps\Practice\DemoLogicAppApi\bin\Debug\net9.0\publish\publish\publish\publish\publish\appsettings.json
-C:\Users\Administrator\Desktop\AzureDevOps\Practice\DemoLogicAppApi\bin\Debug\net9.0\publish\publish\publish\publish\publish\DemoLogicAppApi.deps.json
-C:\Users\Administrator\Desktop\AzureDevOps\Practice\DemoLogicAppApi\bin\Debug\net9.0\publish\publish\publish\publish\publish\DemoLogicAppApi.runtimeconfig.json
-C:\Users\Administrator\Desktop\AzureDevOps\Practice\DemoLogicAppApi\bin\Debug\net9.0\publish\publish\publish\publish\publish\DemoLogicAppApi.staticwebassets.endpoints.json
 C:\Users\Administrator\Desktop\AzureDevOps\Practice\DemoLogicAppApi\bin\Debug\net9.0\DemoLogicAppApi.staticwebassets.endpoints.json
-C:\Users\Administrator\Desktop\AzureDevOps\Practice\DemoLogicAppApi\bin\Debug\net9.0\publish\publish\publish\publish\publish\publish\web.config
-C:\Users\Administrator\Desktop\AzureDevOps\Practice\DemoLogicAppApi\bin\Debug\net9.0\publish\publish\publish\web.config
-C:\Users\Administrator\Desktop\AzureDevOps\Practice\DemoLogicAppApi\bin\Debug\net9.0\publish\publish\web.config
-C:\Users\Administrator\Desktop\AzureDevOps\Practice\DemoLogicAppApi\bin\Debug\net9.0\publish\web.config
-C:\Users\Administrator\Desktop\AzureDevOps\Practice\DemoLogicAppApi\bin\Debug\net9.0\publish\publish\appsettings.Development.json
-C:\Users\Administrator\Desktop\AzureDevOps\Practice\DemoLogicAppApi\bin\Debug\net9.0\publish\publish\appsettings.json
-C:\Users\Administrator\Desktop\AzureDevOps\Practice\DemoLogicAppApi\bin\Debug\net9.0\publish\publish\DemoLogicAppApi.deps.json
-C:\Users\Administrator\Desktop\AzureDevOps\Practice\DemoLogicAppApi\bin\Debug\net9.0\publish\publish\DemoLogicAppApi.runtimeconfig.json
-C:\Users\Administrator\Desktop\AzureDevOps\Practice\DemoLogicAppApi\bin\Debug\net9.0\publish\publish\publish\publish\publish\publish\appsettings.Development.json
-C:\Users\Administrator\Desktop\AzureDevOps\Practice\DemoLogicAppApi\bin\Debug\net9.0\publish\publish\publish\publish\publish\publish\appsettings.json
-C:\Users\Administrator\Desktop\AzureDevOps\Practice\DemoLogicAppApi\bin\Debug\net9.0\publish\publish\publish\publish\publish\publish\DemoLogicAppApi.deps.json
-C:\Users\Administrator\Desktop\AzureDevOps\Practice\DemoLogicAppApi\bin\Debug\net9.0\publish\publish\publish\publish\publish\publish\DemoLogicAppApi.runtimeconfig.json
-C:\Users\Administrator\Desktop\AzureDevOps\Practice\DemoLogicAppApi\bin\Debug\net9.0\publish\publish\publish\publish\publish\publish\DemoLogicAppApi.staticwebassets.endpoints.json
 C:\Users\Administrator\Desktop\AzureDevOps\Practice\DemoLogicAppApi\bin\Debug\net9.0\DemoLogicAppApi.exe
 C:\Users\Administrator\Desktop\AzureDevOps\Practice\DemoLogicAppApi\bin\Debug\net9.0\DemoLogicAppApi.deps.json
 C:\Users\Administrator\Desktop\AzureDevOps\Practice\DemoLogicAppApi\bin\Debug\net9.0\DemoLogicAppApi.runtimeconfig.json
